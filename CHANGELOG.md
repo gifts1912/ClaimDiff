@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.4 (2026-12-12)
+
+- Review output follows the working tree from the December real-use test.
+
 ## 0.2.3 (2026-12-11)
 
 - New store title "Git Diff Review & Split Commit · ClaimDiff", with a description and search keywords picked by what people type in each store.
