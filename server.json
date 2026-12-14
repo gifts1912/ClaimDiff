@@ -3,7 +3,7 @@
   "name": "io.github.zhiyuanvision-lang/claimdiff-ai-code-review-diff",
   "title": "Git Diff Review & Split Commit · ClaimDiff",
   "description": "Git diff review & split commit: review AI changes by feature, catch silent edits, commit by feature.",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "websiteUrl": "https://zhiyuanv.com/claimdiff.html",
   "icons": [
     {
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "claimdiff-mcp",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "transport": {
         "type": "stdio"
       },

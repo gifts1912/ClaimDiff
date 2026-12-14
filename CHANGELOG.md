@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.5 (2026-12-14)
+- ClaimDiff Pro is now a subscription: ¥3.9 / month through WeChat Pay in mainland China, $19.9 / year by card elsewhere. New subscribers get a 7-day free trial after signing in and subscribing; nothing is charged during it, and you can cancel any time.
+- The 7-day trial without an account is gone: without Pro the interactive demo stays free, and checking your own changes needs Pro.
+- Earlier one-time purchases remain valid forever.
+
 ## 0.2.4 (2026-12-12)
 
 - Review output follows the working tree from the December real-use test.

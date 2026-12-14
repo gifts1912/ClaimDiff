@@ -38,10 +38,12 @@
    （Claude Code 用户将 `--cursor` 换为 `--claude`。）安装后 Agent 改完代码会自动把结构化总结写入 `.claimdiff/summary.md`（自动加入 `.git/info/exclude` 不污染 Git），完成核对并自动弹出导读面板。
 2. **随时手动打开**：点击编辑器左侧 **Git 源代码管理栏顶部的核对图标（`打开改动导读`）**，或按 `Cmd+Shift+P` / `Ctrl+Shift+P` 执行 **`ClaimDiff: 打开改动导读`**。
 
-## 🎁 免费试用与买断说明
+## 🎁 价格与免费试用
 
-- **免登录免费试用 7 天**（功能和 Pro 完全相同，源码与改动 100% 留在本机）。
-- 试用期结束后需一次性购买 **ClaimDiff Pro 终身版**（无按月自动续费，同一账号可在 VS Code、Cursor、Claude Code、Antigravity、DeepSeek Harness 多端通用，享 14 天无理由全额退款）。详见 [官方网站](https://www.zhiyuanv.com/software.html#claimdiff)。
+- **ClaimDiff Pro 订阅**：中国大陆微信支付连续包月 ¥3.9 / 月，其他地区银行卡连续包年 $19.9 / 年；自动续费，可随时取消，取消后可用到已付费的周期结束。同一账号可在 VS Code、Cursor、Claude Code、Antigravity、DeepSeek Harness 多端通用，7 天无理由全额退款：每笔扣费（含试用结束后的首笔和每次续费）后 7 天内可申请该笔全额退款。
+- **新用户免费试用 7 天**：首次订阅时登录并在微信签约自动续费（或填写银行卡），当天不扣费，7 天后才收取第一笔费用；试用期内取消不产生任何费用。
+- 未开通 Pro 时可以免费体验内置的交互示例导读（命令面板里的 `ClaimDiff: 体验交互式改动导读示例`）；核对自己的改动需要 Pro。源码与改动 100% 留在本机。
+- 此前已买断的用户权益不变，永久有效。详见 [官方网站](https://www.zhiyuanv.com/software.html#claimdiff)。
 
 ---
 
@@ -75,4 +77,4 @@ Revert and commit work on uncommitted changes only. ClaimDiff does not check tha
 2. **Manual Open**: Click the **ClaimDiff checklist icon** in the Source Control (`Git`) title bar, or run **`ClaimDiff: Open Change Guide`** from the Command Palette.
 
 ### Trial & Pricing
-Includes a **7-day full-featured free trial** (no sign-in required). After the trial, a one-time **ClaimDiff Pro** lifetime purchase unlocks all supported editors and AI clients with a 14-day full refund guarantee. Details at [zhiyuanv.com/claimdiff.html](https://www.zhiyuanv.com/claimdiff.html).
+**ClaimDiff Pro** is a subscription: $19.9 / year by card (¥3.9 / month through WeChat Pay in mainland China), one account for all supported editors and AI clients. New subscribers get a **7-day free trial**: sign in and enter a card (or sign the WeChat auto-renewal contract), nothing is charged for 7 days, and cancelling during the trial costs nothing. Cancel any time; access lasts to the end of the paid period, and there is a 7-day money-back guarantee: any charge (the first one after the trial and every renewal) is refunded in full if you ask within 7 days of that charge. Without Pro the built-in interactive demo (`ClaimDiff: Try Interactive Change Guide Demo`) is free; checking your own changes needs Pro. Earlier one-time purchases remain valid forever. Details at [zhiyuanv.com/claimdiff.html](https://www.zhiyuanv.com/claimdiff.html).

@@ -19,5 +19,5 @@ dsh plugin --profile web add dsh-claimdiff
 ```
 
 1. Open a new tab in the right sidebar and pick the **ClaimDiff** card on its guide page to open the change guide for the session's repository — or, while previewing any document, click **`ClaimDiff`** in the top-right preview toolbar.
-2. Includes a **7-day full-featured free trial** (no sign-in required), followed by a one-time lifetime Pro license across all supported IDEs & AI clients.
+2. Pro is a subscription ($19.9 / year by card, or ¥3.9 / month through WeChat Pay in mainland China) with a **7-day free trial** for new subscribers: sign in and subscribe, nothing is charged for 7 days, cancel any time. One account covers all supported IDEs & AI clients. Without Pro the built-in interactive demo guide is free.
 3. Official Website: https://www.zhiyuanv.com/claimdiff.html
