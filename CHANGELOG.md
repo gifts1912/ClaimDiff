@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.7 (2026-12-15)
+
+- Domestic edition detection now selects Domestic (¥3.9 / month, WeChat Pay) whenever Chinese appears anywhere in the OS preferred language list (macOS `AppleLanguages`, Windows `User Profile\Languages` / `LocaleName`, Linux `LANGUAGE`), even when not the primary language, with `navigator.languages` fallback in client scripts.
+- Replaced the paywall and account panel bundle link with NoteRecall cross-promotion (`https://www.zhiyuanv.com/noterecall.html`).
+
+## 0.2.6 (2026-12-14)
+
+- Migrate Official MCP Registry namespace to `com.zhiyuanv/claimdiff` and mirror public repo on GitLab.
+
 ## 0.2.5 (2026-12-14)
 - ClaimDiff Pro is now a subscription: ¥3.9 / month through WeChat Pay in mainland China, $19.9 / year by card elsewhere. New subscribers get a 7-day free trial after signing in and subscribing; nothing is charged during it, and you can cancel any time.
 - The 7-day trial without an account is gone: without Pro the interactive demo stays free, and checking your own changes needs Pro.
