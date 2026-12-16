@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/zhiyuanvision-lang/ClaimDiff/main/packages/vscode/images/icon.png" width="84" height="84" alt="ClaimDiff Logo" />
+  <img src="https://raw.githubusercontent.com/gifts1912/ClaimDiff/main/packages/vscode/images/icon.png" width="84" height="84" alt="ClaimDiff Logo" />
   <h1>Git Diff Review &amp; Split Commit · ClaimDiff</h1>
   <p><strong>核对 AI 编程智能体「说做了什么」与「实际改了什么」——把冗长杂乱的 Git Diff 秒变可点击逐项核对的改动导读</strong></p>
   <p><em>Verify what your AI coding agent says it built against the real git diff: clickable feature-to-hunk review guide with mismatch warnings</em></p>
@@ -9,7 +9,7 @@
     <a href="https://open-vsx.org/extension/claimdiff/claimdiff-vscode"><img src="https://img.shields.io/open-vsx/v/claimdiff/claimdiff-vscode?style=for-the-badge&label=Cursor%20%2F%20Open%20VSX&color=059669" alt="Open VSX" /></a>
     <a href="https://marketplace.visualstudio.com/items?itemName=claimdiff.claimdiff-vscode"><img src="https://img.shields.io/visual-studio-marketplace/v/claimdiff.claimdiff-vscode?style=for-the-badge&label=VS%20Code&color=0284c7" alt="VS Code Marketplace" /></a>
     <a href="https://www.npmjs.com/package/claimdiff-mcp"><img src="https://img.shields.io/npm/v/claimdiff-mcp?style=for-the-badge&label=npm%20MCP&color=cb3837" alt="npm claimdiff-mcp" /></a>
-    <a href="https://glama.ai/mcp/servers/zhiyuanvision-lang/ClaimDiff"><img src="https://glama.ai/mcp/servers/zhiyuanvision-lang/ClaimDiff/badges/score.svg" alt="zhiyuanvision-lang/ClaimDiff MCP server" /></a>
+    <a href="https://glama.ai/mcp/servers/gifts1912/ClaimDiff"><img src="https://glama.ai/mcp/servers/gifts1912/ClaimDiff/badges/score.svg" alt="gifts1912/ClaimDiff MCP server" /></a>
   </p>
 
   <p>
@@ -62,9 +62,9 @@ dsh plugin --profile web add dsh-claimdiff
 | 所在平台 | 安装渠道 | 触发与打开方式 |
 | :--- | :--- | :--- |
 | **VS Code / Cursor / Windsurf / TRAE / VSCodium** | 扩展商店搜索 **`ClaimDiff`** 安装（`claimdiff.claimdiff-vscode`），或从 GitHub Releases 下载 `.vsix` 离线安装 | Agent 改完代码自动打开；或点击左侧 Git 源代码管理栏顶部的 **核对图标（`打开改动导读`）** |
-| **Claude Code / Claude Desktop** | 执行 `/plugin marketplace add zhiyuanvision-lang/ClaimDiff` 再执行 `/plugin install claimdiff@claimdiff-marketplace`（或上方 `install --claude`） | Agent 完成改码后自动调用 `claimdiff` 技能写总结、核对并在对话内直接展开交互导读面板 |
+| **Claude Code / Claude Desktop** | 执行 `/plugin marketplace add gifts1912/ClaimDiff` 再执行 `/plugin install claimdiff@claimdiff-marketplace`（或上方 `install --claude`） | Agent 完成改码后自动调用 `claimdiff` 技能写总结、核对并在对话内直接展开交互导读面板 |
 | **DeepSeek Harness** | 插件页添加 `dsh-claimdiff` 或运行 `dsh plugin --profile web add dsh-claimdiff` | 在文档预览工具栏点击 **`ClaimDiff`** 按钮，右侧分栏直接打开当前 Git 仓库的改动导读 |
-| **Google Antigravity** | 从 [GitHub Releases](https://github.com/zhiyuanvision-lang/ClaimDiff/releases) 下载 `claimdiff-antigravity-<版本>.zip` 安装 | 右侧辅助面板（Sidecar）直接打开 ClaimDiff 导读，点击改动块联动查看 |
+| **Google Antigravity** | 从 [GitHub Releases](https://github.com/gifts1912/ClaimDiff/releases) 下载 `claimdiff-antigravity-<版本>.zip` 安装 | 右侧辅助面板（Sidecar）直接打开 ClaimDiff 导读，点击改动块联动查看 |
 | **任意终端 / 独立浏览器** | 无需安装扩展，直接在任意 Git 仓库目录执行 `npx -y claimdiff-mcp@latest open` | 在本机浏览器启动独立导读面板，随时核对工作区未提交改动或指定 Commit 区间 |
 
 ---
@@ -172,7 +172,7 @@ When **Cursor, Claude Code, DeepSeek Harness, or Antigravity** edits a dozen fil
    dsh plugin --profile web add dsh-claimdiff
    ```
 2. **IDE Extensions**: Search **`ClaimDiff`** (`claimdiff.claimdiff-vscode`) in the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=claimdiff.claimdiff-vscode) or [Open VSX Registry](https://open-vsx.org/extension/claimdiff/claimdiff-vscode) (Cursor / Windsurf / VSCodium).
-3. **Claude Code Marketplace**: Run `/plugin marketplace add zhiyuanvision-lang/ClaimDiff` then `/plugin install claimdiff@claimdiff-marketplace`.
+3. **Claude Code Marketplace**: Run `/plugin marketplace add gifts1912/ClaimDiff` then `/plugin install claimdiff@claimdiff-marketplace`.
 4. **Standalone CLI**: Run `npx -y claimdiff-mcp@latest open` inside any Git repository.
 
 ### Finish the review, not just read it
@@ -190,3 +190,13 @@ Revert and commit work on uncommitted changes only, and only you can trigger the
 - **Three-Way Mismatch Warnings**: Automatically flags `claimedButNoCode`, `claimedPathsNotInDiff`, `inListedFileButNotNamed`, and `unclassified` leftover hunks.
 - **100% Local Privacy & Minimal Context Footprint**: Code, diffs, file paths, and summaries never leave your machine. See [LICENSE.md](LICENSE.md) for anonymous usage telemetry details.
 - **Pro Subscription with a 7-Day Free Trial**: `$19.9` / year by card (`¥3.9` / month through WeChat Pay in mainland China), one account across all supported hosts. A first-time subscriber signs in and enters a card (or signs the WeChat auto-renewal contract); nothing is charged for 7 days, and cancelling during the trial costs nothing. Cancel any time; access lasts to the end of the paid period. Without Pro the built-in interactive demo guide is free. 7-day money-back guarantee: a full refund of any charge (the first one after the trial and every renewal) if you ask within 7 days of that charge. Earlier one-time purchases remain valid forever.
+
+---
+
+## More Local-First Tools by Zhiyuan Vision
+
+- **[AI Notes, Memo & Second Brain · NoteRecall](https://www.zhiyuanv.com/en/noterecall.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/NoteRecall)) — Native macOS, Windows & Linux desktop app + local `stdio` MCP server. Keep plain-text Markdown notes in `~/NoteRecall` and your own LLM API keys strictly in `~/.noterecall` (zero cloud upload, GDPR / UK-GDPR / PIPEDA / PDPA friendly), with confirm-before-filing capture, per-item TODO progress, and character-verified date-cited Q&A (`brew install --cask gifts1912/tap/noterecall`).
+- **[Inkmap](https://www.zhiyuanv.com/en/inkmap.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/InkMap)) — Two-way editable Markdown mind map, logic chart & Mermaid visual canvas.
+- **[ClaimDiff](https://www.zhiyuanv.com/en/claimdiff.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/ClaimDiff)) — Feature-grouped AI git diff verification & split-commit studio.
+- **[WarmPass](https://www.zhiyuanv.com/en/warmpass.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/WarmPass)) — Cross-agent (<1,500-token) live coding session handoff across Cursor, Claude Code, Codex & Antigravity.
+

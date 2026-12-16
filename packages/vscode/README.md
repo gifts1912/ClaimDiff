@@ -1,6 +1,6 @@
 # AI代码审查与Git拆分提交 · ClaimDiff (Git Diff Review & Split Commit)
 
-**[English Guide ↓](#english-guide) · [🌐 官方网站与文档](https://www.zhiyuanv.com/claimdiff.html) · [📦 GitHub Releases](https://github.com/zhiyuanvision-lang/ClaimDiff/releases)**
+**[English Guide ↓](#english-guide) · [🌐 官方网站与文档](https://www.zhiyuanv.com/claimdiff.html) · [📦 GitHub Releases](https://github.com/gifts1912/ClaimDiff/releases)**
 
 **AI Agent 一次改几十个文件、上千行代码，传统按文件平铺的 Git Review 工具早已扛不住。**  
 **ClaimDiff** 专为 AI Agent 编程（Cursor / Claude Code / Copilot / DeepSeek / Antigravity）量身打造：围绕 Agent 输出的**每一个优化点与功能项，自动聚合散落在多文件中的全部代码修改**，把杂乱庞大的 `git diff` 变成一份**按意图组织的可点击改动导读**，成倍提升 Code Review 效率；同时自动亮灯预警**「说了没改」的虚报与「改了没说」的暗改**。

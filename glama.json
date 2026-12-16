@@ -1,6 +1,6 @@
 {
   "$schema": "https://glama.ai/mcp/schemas/server.json",
-  "maintainers": ["zhiyuanvision-lang"],
+  "maintainers": ["gifts1912"],
   "name": "claimdiff-mcp",
   "description": "Verify what your AI coding agent says it built against the real git diff: clickable feature-to-hunk change guide with mismatch warnings for Claude Code, Cursor, VS Code, Antigravity & DeepSeek."
 }

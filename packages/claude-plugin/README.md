@@ -15,6 +15,6 @@ When Claude finishes editing code, **ClaimDiff** organizes scattered multi-file 
 100% local, zero-telemetry skill package: this Claude Directory skill ships only declarative Markdown instructions, executes no background code, makes zero external network calls, and sends no usage data off-platform. Your source code, `git diff`, file paths, and `.claimdiff/summary.md` stay strictly on your computer and are never uploaded to any server.
 
 - **Product Guide & Documentation**: https://zhiyuanv.com/claimdiff.html
-- **Source & Releases**: https://github.com/zhiyuanvision-lang/ClaimDiff
+- **Source & Releases**: https://github.com/gifts1912/ClaimDiff
 - **Privacy Policy**: https://zhiyuanv.com/software.html#claimdiff-privacy
 - **Support**: mailto:contact@zhiyuanv.com
