@@ -38,11 +38,11 @@
    （Claude Code 用户将 `--cursor` 换为 `--claude`。）安装后 Agent 改完代码会自动把结构化总结写入 `.claimdiff/summary.md`（自动加入 `.git/info/exclude` 不污染 Git），完成核对并自动弹出导读面板。
 2. **随时手动打开**：点击编辑器左侧 **Git 源代码管理栏顶部的核对图标（`打开改动导读`）**，或按 `Cmd+Shift+P` / `Ctrl+Shift+P` 执行 **`ClaimDiff: 打开改动导读`**。
 
-## 🎁 价格与免费试用
+## 🎁 价格与免费使用
 
-- **ClaimDiff Pro 订阅**：中国大陆微信支付连续包月 ¥3.9 / 月，其他地区银行卡连续包年 $19.9 / 年；自动续费，可随时取消，取消后可用到已付费的周期结束。同一账号可在 VS Code、Cursor、Claude Code、Antigravity、DeepSeek Harness 多端通用，7 天无理由全额退款：每笔扣费（含试用结束后的首笔和每次续费）后 7 天内可申请该笔全额退款。
-- **新用户免费试用 7 天**：首次订阅时登录并在微信签约自动续费（或填写银行卡），当天不扣费，7 天后才收取第一笔费用；试用期内取消不产生任何费用。
-- 未开通 Pro 时可以免费体验内置的交互示例导读（命令面板里的 `ClaimDiff: 体验交互式改动导读示例`）；核对自己的改动需要 Pro。源码与改动 100% 留在本机。
+- **ClaimDiff Pro**：中国大陆微信支付 ¥19.9 终身买断，其他地区银行卡 $5 终身买断；一次付费永久有效，没有自动续费，购后 7 天内可全额退款。同一账号可在 VS Code、Cursor、Claude Code、Antigravity、DeepSeek Harness 多端通用。
+- **前 5 次免费，不用登录**：对同一个仓库的改动（或同两个提交之间的改动），两小时内核对、归类、查看、批注、撤销和提交都算同一次。内置的交互示例不计次。内置示例在命令面板里：`ClaimDiff: 体验交互式改动导读示例`。
+- 用完之后在面板里直接扫微信收款码购买，付款后立即开通，之后可以再绑定邮箱。源码与改动 100% 留在本机。
 - 此前已买断的用户权益不变，永久有效。详见 [官方网站](https://www.zhiyuanv.com/software.html#claimdiff)。
 
 ---
@@ -76,5 +76,7 @@ Revert and commit work on uncommitted changes only. ClaimDiff does not check tha
    When the agent finishes coding, it writes `.claimdiff/summary.md`, checks it against `git diff`, and opens the guide automatically.
 2. **Manual Open**: Click the **ClaimDiff checklist icon** in the Source Control (`Git`) title bar, or run **`ClaimDiff: Open Change Guide`** from the Command Palette.
 
-### Trial & Pricing
-**ClaimDiff Pro** is a subscription: $19.9 / year by card (¥3.9 / month through WeChat Pay in mainland China), one account for all supported editors and AI clients. New subscribers get a **7-day free trial**: sign in and enter a card (or sign the WeChat auto-renewal contract), nothing is charged for 7 days, and cancelling during the trial costs nothing. Cancel any time; access lasts to the end of the paid period, and there is a 7-day money-back guarantee: any charge (the first one after the trial and every renewal) is refunded in full if you ask within 7 days of that charge. Without Pro the built-in interactive demo (`ClaimDiff: Try Interactive Change Guide Demo`) is free; checking your own changes needs Pro. Earlier one-time purchases remain valid forever. Details at [zhiyuanv.com/claimdiff.html](https://www.zhiyuanv.com/claimdiff.html).
+### Free Uses & Pricing
+Your first 5 reviews are free, without sign-in. Everything done on the same repository's changes (or on the same two commits) within two hours is one use, and the built-in interactive demo (`ClaimDiff: Try Interactive Change Guide Demo`) never counts. After that **ClaimDiff Pro** is a one-time purchase: $5 lifetime by card, or ¥19.9 lifetime through WeChat Pay in mainland China, with a 7-day full refund and no renewal, and one account for all supported editors and AI clients. The panel shows the WeChat Pay code at once and Pro unlocks on payment; linking an email comes afterwards. Earlier one-time purchases remain valid forever. Details at [zhiyuanv.com/claimdiff.html](https://www.zhiyuanv.com/claimdiff.html).
+
+- **Companion Tool — [NoteRecall](https://zhiyuanv.com/noterecall.html?from=claimdiff_vscode)**: Save review decisions & debugging conclusions into a local SQLite/Markdown second brain shared across VS Code, Cursor & Claude Code (`inkmap.noterecall-vscode`).

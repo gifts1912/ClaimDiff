@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/claimdiff",
   "title": "Git Diff Review & Split Commit · ClaimDiff",
   "description": "Git diff review & split commit: review AI changes by feature, catch silent edits, commit by feature.",
-  "version": "0.2.7",
+  "version": "0.2.8",
   "websiteUrl": "https://zhiyuanv.com/claimdiff.html",
   "icons": [
     {
@@ -12,14 +12,14 @@
     }
   ],
   "repository": {
-    "url": "https://gitlab.com/zhiyuanv/ClaimDiff",
-    "source": "gitlab"
+    "url": "https://github.com/gifts1912/ClaimDiff",
+    "source": "github"
   },
   "packages": [
     {
       "registryType": "npm",
       "identifier": "claimdiff-mcp",
-      "version": "0.2.7",
+      "version": "0.2.8",
       "transport": {
         "type": "stdio"
       },

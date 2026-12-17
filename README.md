@@ -133,12 +133,12 @@ Agent 完成编码任务后，按规范将本次任务拆分为清晰的功能�
 
 ---
 
-## 🎁 Pro 订阅：新用户免费试用 7 天
+## 🎁 先免费用 5 次，再决定要不要买 Pro
 
-- **价格**：中国大陆微信支付连续包月 `¥3.9 / 月`；其他地区银行卡连续包年 `$19.9 / 年`。自动续费，可随时取消，取消后可用到已付费的周期结束。
-- **新用户免费试用 7 天**：首次订阅时登录并在微信签约自动续费（或在结账页填写银行卡），当天不扣费，7 天后才收取第一笔费用；试用期内取消不产生任何费用。同一账号只有一次试用。
-- **未开通 Pro**：可以免费查看内置的交互示例导读（`npx -y claimdiff-mcp open --demo`）；核对自己仓库里的改动需要 Pro。
-- **多平台通用**：同一账号可在 VS Code、Cursor、Claude Code、Antigravity、DeepSeek Harness 与命令行全平台通用；7 天无理由全额退款：每笔扣费（含试用结束后的首笔和每次续费）后 7 天内可申请该笔全额退款。此前已买断的用户权益不变，永久有效。详见 [官方网站说明](https://www.zhiyuanv.com/software.html#claimdiff)。
+- **价格**：中国大陆微信支付 `¥19.9` 终身买断；其他地区银行卡 `$5` 终身买断。一次付费永久有效，没有自动续费，购后 7 天内可全额退款。
+- **前 5 次免费，不用登录**：对同一个仓库的改动（或同两个提交之间的改动），两小时内核对、归类、查看、批注、撤销和提交都算同一次。内置的交互示例不计次。内置示例可以用 `npx -y claimdiff-mcp open --demo` 打开。
+- **购买**：面板里直接显示微信收款码，付款后立即开通，之后可以再绑定邮箱；已经买过的用同一账号登录。在 Codex 里只提供登录。
+- **多平台通用**：同一账号可在 VS Code、Cursor、Claude Code、Antigravity、DeepSeek Harness 与命令行全平台通用。此前已买断的用户权益不变，永久有效。详见 [官方网站说明](https://www.zhiyuanv.com/software.html#claimdiff)。
 
 ---
 
@@ -189,14 +189,10 @@ Revert and commit work on uncommitted changes only, and only you can trigger the
 - **Clickable Feature-to-Hunk Navigation**: Jump from each claimed feature directly to its backing diff hunks (and straight to the file & line inside VS Code / Cursor).
 - **Three-Way Mismatch Warnings**: Automatically flags `claimedButNoCode`, `claimedPathsNotInDiff`, `inListedFileButNotNamed`, and `unclassified` leftover hunks.
 - **100% Local Privacy & Minimal Context Footprint**: Code, diffs, file paths, and summaries never leave your machine. See [LICENSE.md](LICENSE.md) for anonymous usage telemetry details.
-- **Pro Subscription with a 7-Day Free Trial**: `$19.9` / year by card (`¥3.9` / month through WeChat Pay in mainland China), one account across all supported hosts. A first-time subscriber signs in and enters a card (or signs the WeChat auto-renewal contract); nothing is charged for 7 days, and cancelling during the trial costs nothing. Cancel any time; access lasts to the end of the paid period. Without Pro the built-in interactive demo guide is free. 7-day money-back guarantee: a full refund of any charge (the first one after the trial and every renewal) if you ask within 7 days of that charge. Earlier one-time purchases remain valid forever.
+- **5 Free Uses, Then a One-Time Purchase**: Your first 5 reviews are free, without sign-in. Everything done on the same repository's changes (or on the same two commits) within two hours is one use; the built-in interactive demo never counts. After that Pro is `$5` lifetime by card, or ¥19.9 lifetime through WeChat Pay in mainland China, with a 7-day full refund and no renewal, and one account across all supported hosts. The panel shows the WeChat Pay code at once and Pro unlocks on payment; linking an email comes afterwards. In Codex the panel only offers signing in. Earlier one-time purchases remain valid forever.
 
----
+### Companion Local-First Tools
 
-## More Local-First Tools by Zhiyuan Vision
-
-- **[AI Notes, Memo & Second Brain · NoteRecall](https://www.zhiyuanv.com/en/noterecall.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/NoteRecall)) — Native macOS, Windows & Linux desktop app + local `stdio` MCP server. Keep plain-text Markdown notes in `~/NoteRecall` and your own LLM API keys strictly in `~/.noterecall` (zero cloud upload, GDPR / UK-GDPR / PIPEDA / PDPA friendly), with confirm-before-filing capture, per-item TODO progress, and character-verified date-cited Q&A (`brew install --cask gifts1912/tap/noterecall`).
-- **[Inkmap](https://www.zhiyuanv.com/en/inkmap.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/InkMap)) — Two-way editable Markdown mind map, logic chart & Mermaid visual canvas.
-- **[ClaimDiff](https://www.zhiyuanv.com/en/claimdiff.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/ClaimDiff)) — Feature-grouped AI git diff verification & split-commit studio.
-- **[WarmPass](https://www.zhiyuanv.com/en/warmpass.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/WarmPass)) — Cross-agent (<1,500-token) live coding session handoff across Cursor, Claude Code, Codex & Antigravity.
-
+- [**NoteRecall**](https://zhiyuanv.com/noterecall.html?from=claimdiff_readme) — Local AI notes, memo & second brain: save review takeaways & architecture decisions from Cursor, Claude Code & Codex into `~/NoteRecall` and ask with verbatim date-cited answers.
+- [**WarmPass**](https://zhiyuanv.com/warmpass.html?from=claimdiff_readme) — Instant cross-agent session handoff across Cursor, Claude Code, Codex & VS Code (`<1,500 tokens`).
+- [**Inkmap**](https://zhiyuanv.com/inkmap.html?from=claimdiff_readme) — Interactive two-way Markdown mind map (`Markmap`) & Mermaid flowchart editor.
