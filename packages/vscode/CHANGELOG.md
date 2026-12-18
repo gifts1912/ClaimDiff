@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+## 0.2.10 (2026-12-18)
+
+- Fixed: in a narrow panel the account panel was cut off on the left.
+- Suggestions of other Yunfan tools now come from the server and only appear at a pause: right after you finish something, or once a result has been on screen for a while. Never while you are typing or a dialog is open. The card is smaller, uses the host's light or dark colours, and its menu has "Don't recommend this product".
+- The account panel lists "More tools", and stays inside the window in narrow panels.
+- DeepSeek Harness: the plugin now updates itself when a new version is out; elsewhere a small note says a newer version is available.
+- DeepSeek Harness: welcome hints from several Yunfan plugins share one corner, one at a time, instead of covering each other and the panel.
+- Paying by card: the card form opens inside the panel, and the buy button is always in view.
+
 ## 0.2.9 (2026-12-17)
 
 - Fixed: the ClaimDiff panel did not open in newer DeepSeek Harness versions (0.3.0 and its previews).
