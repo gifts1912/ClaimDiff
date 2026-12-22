@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.2.14 (2026-12-22)
+
+- Fixed: the link that switches the payment window between WeChat Pay and a bank card did nothing.
+- Easier to read: stronger contrast for the example strip and the payment status, and the price note always matches the amount charged.
+
 ## 0.2.13 (2026-12-22)
 
 - 3 reviews of your own changes are free; after that Pro is needed. The built-in example stays free.
