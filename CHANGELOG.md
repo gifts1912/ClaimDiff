@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.2.13 (2026-12-22)
+
+- 3 reviews of your own changes are free; after that Pro is needed. The built-in example stays free.
+- The upgrade window says what is free and what the step needs.
+- The payment window can switch between WeChat Pay and a bank card.
+
 ## 0.2.12 (2026-12-21)
 
 - VS Code: the card payment page opens beside the panel instead of over it, so paying no longer hides the panel (with two or more editor groups open it takes a tab as before).

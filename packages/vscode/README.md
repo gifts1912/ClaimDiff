@@ -41,7 +41,7 @@
 ## 🎁 价格与免费使用
 
 - **ClaimDiff Pro**：中国大陆微信支付 ¥19.9 终身买断，其他地区银行卡 $5 终身买断；一次付费永久有效，没有自动续费，购后 7 天内可全额退款。同一账号可在 VS Code、Cursor、Claude Code、Antigravity、DeepSeek Harness 多端通用。
-- **前 5 次免费，不用登录**：对同一个仓库的改动（或同两个提交之间的改动），两小时内核对、归类、查看、批注、撤销和提交都算同一次。内置的交互示例不计次。内置示例在命令面板里：`ClaimDiff: 体验交互式改动导读示例`。
+- **前 3 次免费，不用登录**：对同一个仓库的改动（或同两个提交之间的改动），两小时内核对、归类、查看、批注、撤销和提交都算同一次。内置的交互示例不计次。内置示例在命令面板里：`ClaimDiff: 体验交互式改动导读示例`。
 - 用完之后在面板里直接扫微信收款码购买，付款后立即开通，之后可以再绑定邮箱。源码与改动 100% 留在本机。
 - 此前已买断的用户权益不变，永久有效。详见 [官方网站](https://www.zhiyuanv.com/software.html#claimdiff)。
 
@@ -77,6 +77,6 @@ Revert and commit work on uncommitted changes only. ClaimDiff does not check tha
 2. **Manual Open**: Click the **ClaimDiff checklist icon** in the Source Control (`Git`) title bar, or run **`ClaimDiff: Open Change Guide`** from the Command Palette.
 
 ### Free Uses & Pricing
-Your first 5 reviews are free, without sign-in. Everything done on the same repository's changes (or on the same two commits) within two hours is one use, and the built-in interactive demo (`ClaimDiff: Try Interactive Change Guide Demo`) never counts. After that **ClaimDiff Pro** is a one-time purchase: $5 lifetime by card, or ¥19.9 lifetime through WeChat Pay in mainland China, with a 7-day full refund and no renewal, and one account for all supported editors and AI clients. The panel shows the WeChat Pay code at once and Pro unlocks on payment; linking an email comes afterwards. Earlier one-time purchases remain valid forever. Details at [zhiyuanv.com/claimdiff.html](https://www.zhiyuanv.com/claimdiff.html).
+Your first 3 reviews are free, without sign-in. Everything done on the same repository's changes (or on the same two commits) within two hours is one use, and the built-in interactive demo (`ClaimDiff: Try Interactive Change Guide Demo`) never counts. After that **ClaimDiff Pro** is a one-time purchase: $5 lifetime by card, or ¥19.9 lifetime through WeChat Pay in mainland China, with a 7-day full refund and no renewal, and one account for all supported editors and AI clients. The panel shows the WeChat Pay code at once and Pro unlocks on payment; linking an email comes afterwards. Earlier one-time purchases remain valid forever. Details at [zhiyuanv.com/claimdiff.html](https://www.zhiyuanv.com/claimdiff.html).
 
 - **Companion Tool — [NoteHandoff](https://zhiyuanv.com/notehandoff.html?from=claimdiff_vscode)**: Save review decisions & debugging conclusions into a local SQLite/Markdown second brain shared across VS Code, Cursor & Claude Code (`inkmap.noterecall-vscode`).

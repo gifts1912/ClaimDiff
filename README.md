@@ -133,10 +133,10 @@ Agent 完成编码任务后，按规范将本次任务拆分为清晰的功能�
 
 ---
 
-## 🎁 先免费用 5 次，再决定要不要买 Pro
+## 🎁 先免费用 3 次，再决定要不要买 Pro
 
 - **价格**：中国大陆微信支付 `¥19.9` 终身买断；其他地区银行卡 `$5` 终身买断。一次付费永久有效，没有自动续费，购后 7 天内可全额退款。
-- **前 5 次免费，不用登录**：对同一个仓库的改动（或同两个提交之间的改动），两小时内核对、归类、查看、批注、撤销和提交都算同一次。内置的交互示例不计次。内置示例可以用 `npx -y claimdiff-mcp open --demo` 打开。
+- **前 3 次免费，不用登录**：对同一个仓库的改动（或同两个提交之间的改动），两小时内核对、归类、查看、批注、撤销和提交都算同一次。内置的交互示例不计次。内置示例可以用 `npx -y claimdiff-mcp open --demo` 打开。
 - **购买**：面板里直接显示微信收款码，付款后立即开通，之后可以再绑定邮箱；已经买过的用同一账号登录。在 Codex 里只提供登录。
 - **多平台通用**：同一账号可在 VS Code、Cursor、Claude Code、Antigravity、DeepSeek Harness 与命令行全平台通用。此前已买断的用户权益不变，永久有效。详见 [官方网站说明](https://www.zhiyuanv.com/software.html#claimdiff)。
 
@@ -189,7 +189,7 @@ Revert and commit work on uncommitted changes only, and only you can trigger the
 - **Clickable Feature-to-Hunk Navigation**: Jump from each claimed feature directly to its backing diff hunks (and straight to the file & line inside VS Code / Cursor).
 - **Three-Way Mismatch Warnings**: Automatically flags `claimedButNoCode`, `claimedPathsNotInDiff`, `inListedFileButNotNamed`, and `unclassified` leftover hunks.
 - **100% Local Privacy & Minimal Context Footprint**: Code, diffs, file paths, and summaries never leave your machine. See [LICENSE.md](LICENSE.md) for anonymous usage telemetry details.
-- **5 Free Uses, Then a One-Time Purchase**: Your first 5 reviews are free, without sign-in. Everything done on the same repository's changes (or on the same two commits) within two hours is one use; the built-in interactive demo never counts. After that Pro is `$5` lifetime by card, or ¥19.9 lifetime through WeChat Pay in mainland China, with a 7-day full refund and no renewal, and one account across all supported hosts. The panel shows the WeChat Pay code at once and Pro unlocks on payment; linking an email comes afterwards. In Codex the panel only offers signing in. Earlier one-time purchases remain valid forever.
+- **3 Free Uses, Then a One-Time Purchase**: Your first 3 reviews are free, without sign-in. Everything done on the same repository's changes (or on the same two commits) within two hours is one use; the built-in interactive demo never counts. After that Pro is `$5` lifetime by card, or ¥19.9 lifetime through WeChat Pay in mainland China, with a 7-day full refund and no renewal, and one account across all supported hosts. The panel shows the WeChat Pay code at once and Pro unlocks on payment; linking an email comes afterwards. In Codex the panel only offers signing in. Earlier one-time purchases remain valid forever.
 
 ### Companion Local-First Tools
 
@@ -210,7 +210,7 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 - **[i18n Missing Keys & Locale Sync · GlotGrid](https://github.com/gifts1912/GlotGrid)** — 国际化漏翻检查与硬编码扫描 · GlotGrid
 
 <details>
-<summary>All 27 plugins · 全部 27 个插件</summary>
+<summary>All 31 plugins · 全部 31 个插件</summary>
 
 - **[Visual Regression & E2E Testing · ProofStage](https://github.com/gifts1912/ProofStage)** — 视觉回归测试与截图对比 · ProofStage
 - **[Visual Data Pipeline & DAG Workflow · WireDag](https://github.com/gifts1912/WireDag)** — 可视化工作流与数据管道增量重跑 · WireDag
@@ -221,6 +221,9 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 - **[ER Diagram & SQL Migration Risk · SchemaDock](https://github.com/gifts1912/SchemaDock)** — 数据库ER图与SQL迁移风险检查 · SchemaDock
 - **[Citation & Reference Checker · CiteProof](https://github.com/gifts1912/citation-reference-checker-citeproof)** — 参考文献核查与虚假引用检查 · CiteProof
 - **[Duplicate Invoice & Expense Report · InvoSift](https://github.com/gifts1912/invoice-duplicate-expense-report-invosift)** — 电子发票查重与报销表 · InvoSift
+- **[AIGC Check & AI Detector · AigcCheck](https://github.com/gifts1912/aigc-check-ai-detector-aigccheck)** — 论文AI率自查与论文改写 · AigcCheck
+- **[Thesis Defense PPT & Slides · DefenseDeck](https://github.com/gifts1912/thesis-defense-ppt-defensedeck)** — 论文答辩PPT与开题报告PPT · DefenseDeck
+- **[Journal Figure & Three-Line Table · PaperPlot](https://github.com/gifts1912/scientific-figure-three-line-table-paperplot)** — 论文作图与三线表 · PaperPlot
 - **[Thesis Format & Word Template · ThesisFit](https://github.com/gifts1912/thesis-format-word-template-thesisfit)** — 毕业论文排版与论文格式调整 · ThesisFit
 - **[Resume Optimizer & JD Match · CVTailor](https://github.com/gifts1912/resume-optimizer-jd-match-cvtailor)** — 简历优化与JD岗位匹配 · CVTailor
 - **[Payslip Generator & Payroll Split · PaySlice](https://github.com/gifts1912/payslip-payroll-split-payslice)** — 工资条拆分与工资表加密 · PaySlice
@@ -233,6 +236,7 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 - **[Excel Data Cleaning & Pivot · SheetForge](https://github.com/gifts1912/SheetForge)** — Excel表格数据清洗与数据透视表 · SheetForge
 - **[API Contract Drift & OpenAPI Mock · PactPulse](https://github.com/gifts1912/PactPulse)** — 接口调试与前后端联调 · PactPulse
 - **[AI Refactor & Regression Guard · KeepFix](https://github.com/gifts1912/code-refactoring-regression-guardrail-git-bug-fix-keepfix)** — AI代码重构防回归与Bug修复保护 · KeepFix
+- **[Software Copyright & Source Code · CopyReg](https://github.com/gifts1912/software-copyright-ruanzhu-copyreg)** — 软著申请材料与软著源代码整理 · CopyReg
 
 </details>
 <!-- related-plugins:end -->
