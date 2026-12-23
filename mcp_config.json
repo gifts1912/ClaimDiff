@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "claimdiff-mcp@0.2.16",
+        "claimdiff-mcp@0.2.17",
         "mcp"
       ]
     }
