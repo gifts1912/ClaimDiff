@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.19 (2026-12-25)
+
+- DeepSeek Harness: the "+" page in the right sidebar now has a card for this plugin that says what it does; a click opens the plugin.
+- DeepSeek Harness: when a session moves into a Git worktree, the plugin follows it there.
+- DeepSeek Harness: introductions from several Yunfan plugins now share one card that leaves by itself and shows in at most two starts, instead of a strip per plugin.
+- Pro purchases made on the website can be synced into the plugin with one click, and members are counted correctly.
+
 ## 0.2.18 (2026-12-23)
 
 - In DeepSeek Harness the AI can now use ClaimDiff by itself: its tools are available in the conversation, with a skill that tells the AI when to call them. Before, ClaimDiff was only a panel there.
