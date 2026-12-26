@@ -17,5 +17,5 @@ dsh plugin --profile web add dsh-claimdiff
 ```
 
 1. **右侧栏一键打开**：打开右侧栏的新标签页（指南页），点击 **ClaimDiff** 卡片，即可打开当前会话所在仓库的改动核对导读；预览文档时也可以点击右上角预览工具栏的 **`ClaimDiff`** 按钮，在右侧并排打开。
-2. **前 3 次免费，不用登录**：两小时内对同一个仓库的改动做的所有操作算一次，内置的交互示例不计次。用完之后 Pro 一次买断：微信支付 ¥19.9（海外银行卡 $5），永久有效，购后 7 天内可全额退款。面板里直接显示微信收款码，付款后立即开通；一个账号在 DeepSeek Harness、Cursor、VS Code、Claude Code、Antigravity 全平台通用。
+2. **前 3 次免费，不用登录**：两小时内对同一个仓库的改动做的所有操作算一次，内置的交互示例不计次。用完之后 Pro 一次买断：微信支付 ¥19.9（海外银行卡 $5），永久有效。面板里直接显示微信收款码，付款后立即开通；一个账号在 DeepSeek Harness、Cursor、VS Code、Claude Code、Antigravity 全平台通用。
 3. **官方网站与说明**：https://www.zhiyuanv.com/claimdiff.html

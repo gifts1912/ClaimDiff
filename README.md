@@ -135,7 +135,7 @@ Agent 完成编码任务后，按规范将本次任务拆分为清晰的功能�
 
 ## 🎁 先免费用 3 次，再决定要不要买 Pro
 
-- **价格**：中国大陆微信支付 `¥19.9` 终身买断；其他地区银行卡 `$5` 终身买断。一次付费永久有效，没有自动续费，购后 7 天内可全额退款。
+- **价格**：中国大陆微信支付 `¥19.9` 终身买断；其他地区银行卡 `$5` 终身买断。一次付费永久有效，没有自动续费。
 - **前 3 次免费，不用登录**：对同一个仓库的改动（或同两个提交之间的改动），两小时内核对、归类、查看、批注、撤销和提交都算同一次。内置的交互示例不计次。内置示例可以用 `npx -y claimdiff-mcp open --demo` 打开。
 - **购买**：面板里直接显示微信收款码，付款后立即开通，之后可以再绑定邮箱；已经买过的用同一账号登录。在 Codex 里只提供登录。
 - **多平台通用**：同一账号可在 VS Code、Cursor、Claude Code、Antigravity、DeepSeek Harness 与命令行全平台通用。此前已买断的用户权益不变，永久有效。详见 [官方网站说明](https://www.zhiyuanv.com/software.html#claimdiff)。
@@ -189,7 +189,7 @@ Revert and commit work on uncommitted changes only, and only you can trigger the
 - **Clickable Feature-to-Hunk Navigation**: Jump from each claimed feature directly to its backing diff hunks (and straight to the file & line inside VS Code / Cursor).
 - **Three-Way Mismatch Warnings**: Automatically flags `claimedButNoCode`, `claimedPathsNotInDiff`, `inListedFileButNotNamed`, and `unclassified` leftover hunks.
 - **100% Local Privacy & Minimal Context Footprint**: Code, diffs, file paths, and summaries never leave your machine. See [LICENSE.md](LICENSE.md) for anonymous usage telemetry details.
-- **3 Free Uses, Then a One-Time Purchase**: Your first 3 reviews are free, without sign-in. Everything done on the same repository's changes (or on the same two commits) within two hours is one use; the built-in interactive demo never counts. After that Pro is `$5` lifetime by card, or ¥19.9 lifetime through WeChat Pay in mainland China, with a 7-day full refund and no renewal, and one account across all supported hosts. The panel shows the WeChat Pay code at once and Pro unlocks on payment; linking an email comes afterwards. In Codex the panel only offers signing in. Earlier one-time purchases remain valid forever.
+- **3 Free Uses, Then a One-Time Purchase**: Your first 3 reviews are free, without sign-in. Everything done on the same repository's changes (or on the same two commits) within two hours is one use; the built-in interactive demo never counts. After that Pro is `$5` lifetime by card, or ¥19.9 lifetime through WeChat Pay in mainland China and no renewal, and one account across all supported hosts. The panel shows the WeChat Pay code at once and Pro unlocks on payment; linking an email comes afterwards. In Codex the panel only offers signing in. Earlier one-time purchases remain valid forever.
 
 ### Companion Local-First Tools
 

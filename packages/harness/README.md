@@ -19,5 +19,5 @@ dsh plugin --profile web add dsh-claimdiff
 ```
 
 1. Open a new tab in the right sidebar and pick the **ClaimDiff** card on its guide page to open the change guide for the session's repository — or, while previewing any document, click **`ClaimDiff`** in the top-right preview toolbar.
-2. Your first 3 reviews are free, without sign-in: everything done on the same repository's changes within two hours is one use, and the built-in interactive demo never counts. After that Pro is a one-time purchase ($5 lifetime by card, or ¥19.9 lifetime through WeChat Pay in mainland China, 7-day full refund). The panel shows the WeChat Pay code at once and Pro unlocks on payment. One account covers all supported IDEs & AI clients.
+2. Your first 3 reviews are free, without sign-in: everything done on the same repository's changes within two hours is one use, and the built-in interactive demo never counts. After that Pro is a one-time purchase ($5 lifetime by card, or ¥19.9 lifetime through WeChat Pay in mainland China). The panel shows the WeChat Pay code at once and Pro unlocks on payment. One account covers all supported IDEs & AI clients.
 3. Official Website: https://www.zhiyuanv.com/claimdiff.html
