@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.22 (2026-12-28)
+
+- Keep unaffected review tools available when DeepSeek Harness rejects one tool. Clean up registrations when a workspace closes.
+
 ## 0.2.21 (2026-12-26)
 
 - Billing & Account UI: Remove legacy 7-day refund copy and in-plugin refund button across web panels, paywall banners, and skill guides.
