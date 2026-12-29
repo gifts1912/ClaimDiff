@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.24 (2026-12-29)
+
+- Retry a temporarily occupied tool name once during a DeepSeek Harness reload and cancel pending registration when the workspace closes.
+
 ## 0.2.23 (2026-12-28)
 
 - Fixed WeChat Pay QR codes getting cut off in short sidebars. A checkout view is counted only after the code loads and is visible.
