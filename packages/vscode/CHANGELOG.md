@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.25 (2026-12-29)
+
+- Show when all current changes have been reviewed and there are no new differences.
+
 ## 0.2.24 (2026-12-29)
 
 - Retry a temporarily occupied tool name once during a DeepSeek Harness reload and cancel pending registration when the workspace closes.
