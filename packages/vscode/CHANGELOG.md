@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.28 - 2026-12-30
+
+- Record completed CLI reviews and exports separately from previews and empty results.
+
 ## 0.2.25 (2026-12-29)
 
 - Show when all current changes have been reviewed and there are no new differences.
